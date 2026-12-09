@@ -1,0 +1,10 @@
+{
+ "test": "test_s2_05_blog_empty_message",
+ "keep": "§2 글이 없으면 \"Oh, snap. …\" 문구가 나온다.",
+ "observed": {
+  "문구": [
+   "Oh, snap. Looks like we were too busy baking to write any blog posts. Sorry."
+  ],
+  "글 링크": []
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "test": "test_s5_01_search_targets",
+ "keep": "§5 검색 대상은 블로그 글 · 빵 · 매장 세 종류뿐이고, 공개된 페이지만 나온다. 매장은 주소와 본문으로도 검색되고, 글과 빵은 본문으로도 검색된다.",
+ "observed": {
+  "yeast (글 본문)": [
+   [
+    "Blog post: Tracking Wild Yeast",
+    "/blog/wild-yeast/"
+   ]
+  ],
+  "Laugavegur (매장 주소)": [
+   [
+    "Location: Reykjavik",
+    "/locations/reykjavik/"
+   ]
+  ],
+  "sugar (매장 본문 제목 블록)": [
+   [
+    "Location: Hof",
+    "/locations/new-york/"
+   ],
+   [
+    "Location: Reykjavik",
+    "/locations/reykjavik/"
+   ],
+   [
+    "Location: Vik",
+    "/locations/london/"
+   ],
+   [
+    "Location: Selfoss",
+    "/locations/wellington/"
+   ],
+   [
+    "Location: Höfn",
+    "/locations/hofn/"
+   ],
+   [
+    "Location: Akranes",
+    "/locations/akranes/"
+   ],
+   [
+    "Blog post: Desserts with Benefits",
+    "/blog/desserts-benefits/"
+   ]
+  ],
+  "Bagel (빵 제목)": [
+   [
+    "Bread Bagel",
+    "/breads/bagel/"
+   ]
+  ],
+  "Contact (대상 밖 페이지 제목)": [],
+  "Gallery (대상 밖 페이지 제목)": [],
+  "Bagel (bagel을 내림)": []
+ }
+}

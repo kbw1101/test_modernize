@@ -1,0 +1,118 @@
+{
+ "test": "test_s5_05_search_ten_per_page",
+ "keep": "§5 한 페이지에 10개씩 나온다.",
+ "observed": {
+  "loaf, page=1": [
+   [
+    "Bread Test Loaf 01",
+    "/breads/test-loaf-01/"
+   ],
+   [
+    "Bread Test Loaf 02",
+    "/breads/test-loaf-02/"
+   ],
+   [
+    "Bread Test Loaf 03",
+    "/breads/test-loaf-03/"
+   ],
+   [
+    "Bread Test Loaf 04",
+    "/breads/test-loaf-04/"
+   ],
+   [
+    "Bread Test Loaf 05",
+    "/breads/test-loaf-05/"
+   ],
+   [
+    "Bread Test Loaf 06",
+    "/breads/test-loaf-06/"
+   ],
+   [
+    "Bread Test Loaf 07",
+    "/breads/test-loaf-07/"
+   ],
+   [
+    "Bread Test Loaf 08",
+    "/breads/test-loaf-08/"
+   ],
+   [
+    "Bread Test Loaf 09",
+    "/breads/test-loaf-09/"
+   ],
+   [
+    "Bread Test Loaf 10",
+    "/breads/test-loaf-10/"
+   ]
+  ],
+  "loaf, page=2": [
+   [
+    "Bread Test Loaf 11",
+    "/breads/test-loaf-11/"
+   ],
+   [
+    "Bread Test Loaf 12",
+    "/breads/test-loaf-12/"
+   ],
+   [
+    "Blog post: The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/"
+   ]
+  ],
+  "loaf, page=abc": [
+   [
+    "Bread Test Loaf 01",
+    "/breads/test-loaf-01/"
+   ],
+   [
+    "Bread Test Loaf 02",
+    "/breads/test-loaf-02/"
+   ],
+   [
+    "Bread Test Loaf 03",
+    "/breads/test-loaf-03/"
+   ],
+   [
+    "Bread Test Loaf 04",
+    "/breads/test-loaf-04/"
+   ],
+   [
+    "Bread Test Loaf 05",
+    "/breads/test-loaf-05/"
+   ],
+   [
+    "Bread Test Loaf 06",
+    "/breads/test-loaf-06/"
+   ],
+   [
+    "Bread Test Loaf 07",
+    "/breads/test-loaf-07/"
+   ],
+   [
+    "Bread Test Loaf 08",
+    "/breads/test-loaf-08/"
+   ],
+   [
+    "Bread Test Loaf 09",
+    "/breads/test-loaf-09/"
+   ],
+   [
+    "Bread Test Loaf 10",
+    "/breads/test-loaf-10/"
+   ]
+  ],
+  "loaf, page=999": [
+   [
+    "Bread Test Loaf 11",
+    "/breads/test-loaf-11/"
+   ],
+   [
+    "Bread Test Loaf 12",
+    "/breads/test-loaf-12/"
+   ],
+   [
+    "Blog post: The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/"
+   ]
+  ]
+ }
+}

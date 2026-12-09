@@ -1,0 +1,29 @@
+{
+ "test": "test_s1_02_home_promo",
+ "keep": "§1 프로모션 영역에 200×200 이미지, 제목, 리치텍스트가 나온다.",
+ "observed": {
+  "그림": [
+   [
+    "img",
+    200,
+    200,
+    "fill-200x200"
+   ]
+  ],
+  "제목부터": [
+   [
+    "h",
+    3,
+    "Our most excellent bread"
+   ],
+   [
+    "t",
+    "Our most excellent bread"
+   ],
+   [
+    "t",
+    "There's a lot that we can say about our bread but frankly we think you need to taste it to believe it. Crafted from lines of Python, Django and the old staples of HTML, CSS and JS we think you'll love what we're baking. With our demonstrations across our fair Island you're never far from a treat. Come visit us whenever you're nearby."
+   ]
+  ]
+ }
+}

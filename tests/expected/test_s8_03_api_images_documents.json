@@ -1,0 +1,1220 @@
+{
+ "test": "test_s8_03_api_images_documents",
+ "keep": "§8 [추가] `/api/v2/images/`와 `/api/v2/documents/` 엔드포인트도 같은 규칙을 지킨다.",
+ "observed": {
+  "/api/v2/images/": {
+   "status": 200,
+   "json": {
+    "meta": {
+     "total_count": 37
+    },
+    "items": [
+     {
+      "id": 8,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/8/",
+       "tags": [],
+       "download_url": "/media/original_images/roberta_johnson.jpeg"
+      },
+      "title": "Roberta Johnson"
+     },
+     {
+      "id": 9,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/9/",
+       "tags": [],
+       "download_url": "/media/original_images/breads1.jpg"
+      },
+      "title": "Breads 1"
+     },
+     {
+      "id": 10,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/10/",
+       "tags": [],
+       "download_url": "/media/original_images/breads2.jpg"
+      },
+      "title": "Breads 2"
+     },
+     {
+      "id": 11,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/11/",
+       "tags": [],
+       "download_url": "/media/original_images/breads3.jpg"
+      },
+      "title": "Breads 3"
+     },
+     {
+      "id": 12,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/12/",
+       "tags": [],
+       "download_url": "/media/original_images/breads4.jpg"
+      },
+      "title": "Breads 4"
+     },
+     {
+      "id": 14,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/14/",
+       "tags": [],
+       "download_url": "/media/original_images/bread5.jpg"
+      },
+      "title": "Breads 5"
+     },
+     {
+      "id": 15,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/15/",
+       "tags": [],
+       "download_url": "/media/original_images/bread6.jpg"
+      },
+      "title": "Breads 6"
+     },
+     {
+      "id": 21,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/21/",
+       "tags": [],
+       "download_url": "/media/original_images/yeast.jpg"
+      },
+      "title": "Yeast"
+     },
+     {
+      "id": 22,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/22/",
+       "tags": [],
+       "download_url": "/media/original_images/Bedouins_making_bread.jpg"
+      },
+      "title": "Bedouins"
+     },
+     {
+      "id": 23,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/23/",
+       "tags": [],
+       "download_url": "/media/original_images/Olandshvedebrod_6082070226.jpg"
+      },
+      "title": "Ølandshvedebrød"
+     },
+     {
+      "id": 24,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/24/",
+       "tags": [],
+       "download_url": "/media/original_images/soda_bread.jpg"
+      },
+      "title": "Soda Bread"
+     },
+     {
+      "id": 25,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/25/",
+       "tags": [],
+       "download_url": "/media/original_images/sliced.jpg"
+      },
+      "title": "Sandwich Bread"
+     },
+     {
+      "id": 26,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/26/",
+       "tags": [],
+       "download_url": "/media/original_images/Anadama_bread_1.jpg"
+      },
+      "title": "Anadama_bread"
+     },
+     {
+      "id": 28,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/28/",
+       "tags": [],
+       "download_url": "/media/original_images/Appam_served_with_Coconut_Milk_in_Tamil_Nadu.JPG"
+      },
+      "title": "Appam"
+     },
+     {
+      "id": 29,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/29/",
+       "tags": [],
+       "download_url": "/media/original_images/Arepa_asada.JPG"
+      },
+      "title": "Arepa"
+     },
+     {
+      "id": 30,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/30/",
+       "tags": [],
+       "download_url": "/media/original_images/Bagel.jpg"
+      },
+      "title": "Bagel"
+     },
+     {
+      "id": 31,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/31/",
+       "tags": [],
+       "download_url": "/media/original_images/Baguette_de_pain_WikiCheese_Lausanne.jpg"
+      },
+      "title": "Baguette"
+     },
+     {
+      "id": 32,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/32/",
+       "tags": [],
+       "download_url": "/media/original_images/Bammies.jpg"
+      },
+      "title": "Bammies"
+     },
+     {
+      "id": 33,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/33/",
+       "tags": [],
+       "download_url": "/media/original_images/Bazin.jpg"
+      },
+      "title": "Bazin"
+     },
+     {
+      "id": 34,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/34/",
+       "tags": [],
+       "download_url": "/media/original_images/Bean-jam-bunanpankatori-cityjapan.JPG"
+      },
+      "title": "Bunanpankatori"
+     }
+    ]
+   }
+  },
+  "/api/v2/images/?limit=50": {
+   "status": 400,
+   "json": {
+    "message": "limit cannot be higher than 20"
+   }
+  },
+  "/api/v2/images/?limit=20&offset=0": {
+   "status": 200,
+   "json": {
+    "meta": {
+     "total_count": 37
+    },
+    "items": [
+     {
+      "id": 8,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/8/",
+       "tags": [],
+       "download_url": "/media/original_images/roberta_johnson.jpeg"
+      },
+      "title": "Roberta Johnson"
+     },
+     {
+      "id": 9,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/9/",
+       "tags": [],
+       "download_url": "/media/original_images/breads1.jpg"
+      },
+      "title": "Breads 1"
+     },
+     {
+      "id": 10,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/10/",
+       "tags": [],
+       "download_url": "/media/original_images/breads2.jpg"
+      },
+      "title": "Breads 2"
+     },
+     {
+      "id": 11,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/11/",
+       "tags": [],
+       "download_url": "/media/original_images/breads3.jpg"
+      },
+      "title": "Breads 3"
+     },
+     {
+      "id": 12,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/12/",
+       "tags": [],
+       "download_url": "/media/original_images/breads4.jpg"
+      },
+      "title": "Breads 4"
+     },
+     {
+      "id": 14,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/14/",
+       "tags": [],
+       "download_url": "/media/original_images/bread5.jpg"
+      },
+      "title": "Breads 5"
+     },
+     {
+      "id": 15,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/15/",
+       "tags": [],
+       "download_url": "/media/original_images/bread6.jpg"
+      },
+      "title": "Breads 6"
+     },
+     {
+      "id": 21,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/21/",
+       "tags": [],
+       "download_url": "/media/original_images/yeast.jpg"
+      },
+      "title": "Yeast"
+     },
+     {
+      "id": 22,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/22/",
+       "tags": [],
+       "download_url": "/media/original_images/Bedouins_making_bread.jpg"
+      },
+      "title": "Bedouins"
+     },
+     {
+      "id": 23,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/23/",
+       "tags": [],
+       "download_url": "/media/original_images/Olandshvedebrod_6082070226.jpg"
+      },
+      "title": "Ølandshvedebrød"
+     },
+     {
+      "id": 24,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/24/",
+       "tags": [],
+       "download_url": "/media/original_images/soda_bread.jpg"
+      },
+      "title": "Soda Bread"
+     },
+     {
+      "id": 25,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/25/",
+       "tags": [],
+       "download_url": "/media/original_images/sliced.jpg"
+      },
+      "title": "Sandwich Bread"
+     },
+     {
+      "id": 26,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/26/",
+       "tags": [],
+       "download_url": "/media/original_images/Anadama_bread_1.jpg"
+      },
+      "title": "Anadama_bread"
+     },
+     {
+      "id": 28,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/28/",
+       "tags": [],
+       "download_url": "/media/original_images/Appam_served_with_Coconut_Milk_in_Tamil_Nadu.JPG"
+      },
+      "title": "Appam"
+     },
+     {
+      "id": 29,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/29/",
+       "tags": [],
+       "download_url": "/media/original_images/Arepa_asada.JPG"
+      },
+      "title": "Arepa"
+     },
+     {
+      "id": 30,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/30/",
+       "tags": [],
+       "download_url": "/media/original_images/Bagel.jpg"
+      },
+      "title": "Bagel"
+     },
+     {
+      "id": 31,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/31/",
+       "tags": [],
+       "download_url": "/media/original_images/Baguette_de_pain_WikiCheese_Lausanne.jpg"
+      },
+      "title": "Baguette"
+     },
+     {
+      "id": 32,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/32/",
+       "tags": [],
+       "download_url": "/media/original_images/Bammies.jpg"
+      },
+      "title": "Bammies"
+     },
+     {
+      "id": 33,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/33/",
+       "tags": [],
+       "download_url": "/media/original_images/Bazin.jpg"
+      },
+      "title": "Bazin"
+     },
+     {
+      "id": 34,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/34/",
+       "tags": [],
+       "download_url": "/media/original_images/Bean-jam-bunanpankatori-cityjapan.JPG"
+      },
+      "title": "Bunanpankatori"
+     }
+    ]
+   }
+  },
+  "/api/v2/images/?limit=20&offset=20": {
+   "status": 200,
+   "json": {
+    "meta": {
+     "total_count": 37
+    },
+    "items": [
+     {
+      "id": 35,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/35/",
+       "tags": [],
+       "download_url": "/media/original_images/Belgische_waffeln.jpg"
+      },
+      "title": "Belgian Waffle"
+     },
+     {
+      "id": 36,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/36/",
+       "tags": [],
+       "download_url": "/media/original_images/Bolani_Afghan_bread_01.jpg"
+      },
+      "title": "Afghan Bolani"
+     },
+     {
+      "id": 37,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/37/",
+       "tags": [],
+       "download_url": "/media/original_images/Breads_1.jpg"
+      },
+      "title": "Misc Breads"
+     },
+     {
+      "id": 39,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/39/",
+       "tags": [],
+       "download_url": "/media/original_images/Sourdough_rye_with_walnuts.jpg"
+      },
+      "title": "Rye Bread"
+     },
+     {
+      "id": 40,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/40/",
+       "tags": [],
+       "download_url": "/media/original_images/Bhakri_1.jpg"
+      },
+      "title": "Bhakri"
+     },
+     {
+      "id": 41,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/41/",
+       "tags": [],
+       "download_url": "/media/original_images/sprint_crew.jpg"
+      },
+      "title": "Sprint Crew"
+     },
+     {
+      "id": 42,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/42/",
+       "tags": [],
+       "download_url": "/media/original_images/bakingsoda.jpg"
+      },
+      "title": "Baking Soda"
+     },
+     {
+      "id": 43,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/43/",
+       "tags": [],
+       "download_url": "/media/original_images/bostoncream.jpg"
+      },
+      "title": "Boston Cream Pie"
+     },
+     {
+      "id": 44,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/44/",
+       "tags": [],
+       "download_url": "/media/original_images/aevar-gudmundsson-selfoss.jpg"
+      },
+      "title": "Image by Ævar Guðmundsson"
+     },
+     {
+      "id": 45,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/45/",
+       "tags": [],
+       "download_url": "/media/original_images/reykjavik-sverrir-thorolfsson.jpg"
+      },
+      "title": "Image by Sverrir Thorolfsson"
+     },
+     {
+      "id": 46,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/46/",
+       "tags": [],
+       "download_url": "/media/original_images/hof-cornell-university-filter.jpg"
+      },
+      "title": "Glacier descending near Hof"
+     },
+     {
+      "id": 47,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/47/",
+       "tags": [],
+       "download_url": "/media/original_images/vik.jpg"
+      },
+      "title": "Old buildings above Vik"
+     },
+     {
+      "id": 48,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/48/",
+       "tags": [],
+       "download_url": "/media/original_images/Hofn.jpg"
+      },
+      "title": "Höfn from above"
+     },
+     {
+      "id": 49,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/49/",
+       "tags": [],
+       "download_url": "/media/original_images/Akranes.jpg"
+      },
+      "title": "Akranes"
+     },
+     {
+      "id": 51,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/51/",
+       "tags": [],
+       "download_url": "/media/original_images/muddy_waters_hUPkmSW.jpg"
+      },
+      "title": "Muddy Waters"
+     },
+     {
+      "id": 52,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/52/",
+       "tags": [],
+       "download_url": "/media/original_images/olivia_ava.jpeg"
+      },
+      "title": "Olivia Ava"
+     },
+     {
+      "id": 53,
+      "meta": {
+       "type": "wagtailimages.Image",
+       "detail_url": "http://127.0.0.1:8000/api/v2/images/53/",
+       "tags": [],
+       "download_url": "/media/original_images/lightnin_hopkins.jpg"
+      },
+      "title": "Lightnin' Hopkins"
+     }
+    ]
+   }
+  },
+  "/api/v2/images/?limit=20&offset=40": {
+   "status": 200,
+   "json": {
+    "meta": {
+     "total_count": 37
+    },
+    "items": []
+   }
+  },
+  "이미지 상세": {
+   "8": {
+    "status": 200,
+    "json": {
+     "id": 8,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/8/",
+      "tags": [],
+      "download_url": "/media/original_images/roberta_johnson.jpeg"
+     },
+     "title": "Roberta Johnson",
+     "width": 300,
+     "height": 282
+    }
+   },
+   "9": {
+    "status": 200,
+    "json": {
+     "id": 9,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/9/",
+      "tags": [],
+      "download_url": "/media/original_images/breads1.jpg"
+     },
+     "title": "Breads 1",
+     "width": 1080,
+     "height": 831
+    }
+   },
+   "10": {
+    "status": 200,
+    "json": {
+     "id": 10,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/10/",
+      "tags": [],
+      "download_url": "/media/original_images/breads2.jpg"
+     },
+     "title": "Breads 2",
+     "width": 1080,
+     "height": 1151
+    }
+   },
+   "11": {
+    "status": 200,
+    "json": {
+     "id": 11,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/11/",
+      "tags": [],
+      "download_url": "/media/original_images/breads3.jpg"
+     },
+     "title": "Breads 3",
+     "width": 1080,
+     "height": 1080
+    }
+   },
+   "12": {
+    "status": 200,
+    "json": {
+     "id": 12,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/12/",
+      "tags": [],
+      "download_url": "/media/original_images/breads4.jpg"
+     },
+     "title": "Breads 4",
+     "width": 1080,
+     "height": 1240
+    }
+   },
+   "14": {
+    "status": 200,
+    "json": {
+     "id": 14,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/14/",
+      "tags": [],
+      "download_url": "/media/original_images/bread5.jpg"
+     },
+     "title": "Breads 5",
+     "width": 800,
+     "height": 600
+    }
+   },
+   "15": {
+    "status": 200,
+    "json": {
+     "id": 15,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/15/",
+      "tags": [],
+      "download_url": "/media/original_images/bread6.jpg"
+     },
+     "title": "Breads 6",
+     "width": 1008,
+     "height": 756
+    }
+   },
+   "21": {
+    "status": 200,
+    "json": {
+     "id": 21,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/21/",
+      "tags": [],
+      "download_url": "/media/original_images/yeast.jpg"
+     },
+     "title": "Yeast",
+     "width": 1024,
+     "height": 682
+    }
+   },
+   "22": {
+    "status": 200,
+    "json": {
+     "id": 22,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/22/",
+      "tags": [],
+      "download_url": "/media/original_images/Bedouins_making_bread.jpg"
+     },
+     "title": "Bedouins",
+     "width": 1000,
+     "height": 669
+    }
+   },
+   "23": {
+    "status": 200,
+    "json": {
+     "id": 23,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/23/",
+      "tags": [],
+      "download_url": "/media/original_images/Olandshvedebrod_6082070226.jpg"
+     },
+     "title": "Ølandshvedebrød",
+     "width": 1000,
+     "height": 664
+    }
+   },
+   "24": {
+    "status": 200,
+    "json": {
+     "id": 24,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/24/",
+      "tags": [],
+      "download_url": "/media/original_images/soda_bread.jpg"
+     },
+     "title": "Soda Bread",
+     "width": 733,
+     "height": 481
+    }
+   },
+   "25": {
+    "status": 200,
+    "json": {
+     "id": 25,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/25/",
+      "tags": [],
+      "download_url": "/media/original_images/sliced.jpg"
+     },
+     "title": "Sandwich Bread",
+     "width": 1024,
+     "height": 677
+    }
+   },
+   "26": {
+    "status": 200,
+    "json": {
+     "id": 26,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/26/",
+      "tags": [],
+      "download_url": "/media/original_images/Anadama_bread_1.jpg"
+     },
+     "title": "Anadama_bread",
+     "width": 1200,
+     "height": 800
+    }
+   },
+   "28": {
+    "status": 200,
+    "json": {
+     "id": 28,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/28/",
+      "tags": [],
+      "download_url": "/media/original_images/Appam_served_with_Coconut_Milk_in_Tamil_Nadu.JPG"
+     },
+     "title": "Appam",
+     "width": 1200,
+     "height": 541
+    }
+   },
+   "29": {
+    "status": 200,
+    "json": {
+     "id": 29,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/29/",
+      "tags": [],
+      "download_url": "/media/original_images/Arepa_asada.JPG"
+     },
+     "title": "Arepa",
+     "width": 1200,
+     "height": 900
+    }
+   },
+   "30": {
+    "status": 200,
+    "json": {
+     "id": 30,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/30/",
+      "tags": [],
+      "download_url": "/media/original_images/Bagel.jpg"
+     },
+     "title": "Bagel",
+     "width": 1200,
+     "height": 1038
+    }
+   },
+   "31": {
+    "status": 200,
+    "json": {
+     "id": 31,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/31/",
+      "tags": [],
+      "download_url": "/media/original_images/Baguette_de_pain_WikiCheese_Lausanne.jpg"
+     },
+     "title": "Baguette",
+     "width": 1200,
+     "height": 583
+    }
+   },
+   "32": {
+    "status": 200,
+    "json": {
+     "id": 32,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/32/",
+      "tags": [],
+      "download_url": "/media/original_images/Bammies.jpg"
+     },
+     "title": "Bammies",
+     "width": 1200,
+     "height": 1078
+    }
+   },
+   "33": {
+    "status": 200,
+    "json": {
+     "id": 33,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/33/",
+      "tags": [],
+      "download_url": "/media/original_images/Bazin.jpg"
+     },
+     "title": "Bazin",
+     "width": 1200,
+     "height": 900
+    }
+   },
+   "34": {
+    "status": 200,
+    "json": {
+     "id": 34,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/34/",
+      "tags": [],
+      "download_url": "/media/original_images/Bean-jam-bunanpankatori-cityjapan.JPG"
+     },
+     "title": "Bunanpankatori",
+     "width": 800,
+     "height": 640
+    }
+   },
+   "35": {
+    "status": 200,
+    "json": {
+     "id": 35,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/35/",
+      "tags": [],
+      "download_url": "/media/original_images/Belgische_waffeln.jpg"
+     },
+     "title": "Belgian Waffle",
+     "width": 1200,
+     "height": 910
+    }
+   },
+   "36": {
+    "status": 200,
+    "json": {
+     "id": 36,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/36/",
+      "tags": [],
+      "download_url": "/media/original_images/Bolani_Afghan_bread_01.jpg"
+     },
+     "title": "Afghan Bolani",
+     "width": 1280,
+     "height": 960
+    }
+   },
+   "37": {
+    "status": 200,
+    "json": {
+     "id": 37,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/37/",
+      "tags": [],
+      "download_url": "/media/original_images/Breads_1.jpg"
+     },
+     "title": "Misc Breads",
+     "width": 1200,
+     "height": 796
+    }
+   },
+   "39": {
+    "status": 200,
+    "json": {
+     "id": 39,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/39/",
+      "tags": [],
+      "download_url": "/media/original_images/Sourdough_rye_with_walnuts.jpg"
+     },
+     "title": "Rye Bread",
+     "width": 1200,
+     "height": 773
+    }
+   },
+   "40": {
+    "status": 200,
+    "json": {
+     "id": 40,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/40/",
+      "tags": [],
+      "download_url": "/media/original_images/Bhakri_1.jpg"
+     },
+     "title": "Bhakri",
+     "width": 1200,
+     "height": 900
+    }
+   },
+   "41": {
+    "status": 200,
+    "json": {
+     "id": 41,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/41/",
+      "tags": [],
+      "download_url": "/media/original_images/sprint_crew.jpg"
+     },
+     "title": "Sprint Crew",
+     "width": 1000,
+     "height": 750
+    }
+   },
+   "42": {
+    "status": 200,
+    "json": {
+     "id": 42,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/42/",
+      "tags": [],
+      "download_url": "/media/original_images/bakingsoda.jpg"
+     },
+     "title": "Baking Soda",
+     "width": 1024,
+     "height": 678
+    }
+   },
+   "43": {
+    "status": 200,
+    "json": {
+     "id": 43,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/43/",
+      "tags": [],
+      "download_url": "/media/original_images/bostoncream.jpg"
+     },
+     "title": "Boston Cream Pie",
+     "width": 1024,
+     "height": 683
+    }
+   },
+   "44": {
+    "status": 200,
+    "json": {
+     "id": 44,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/44/",
+      "tags": [],
+      "download_url": "/media/original_images/aevar-gudmundsson-selfoss.jpg"
+     },
+     "title": "Image by Ævar Guðmundsson",
+     "width": 1400,
+     "height": 932
+    }
+   },
+   "45": {
+    "status": 200,
+    "json": {
+     "id": 45,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/45/",
+      "tags": [],
+      "download_url": "/media/original_images/reykjavik-sverrir-thorolfsson.jpg"
+     },
+     "title": "Image by Sverrir Thorolfsson",
+     "width": 992,
+     "height": 971
+    }
+   },
+   "46": {
+    "status": 200,
+    "json": {
+     "id": 46,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/46/",
+      "tags": [],
+      "download_url": "/media/original_images/hof-cornell-university-filter.jpg"
+     },
+     "title": "Glacier descending near Hof",
+     "width": 1200,
+     "height": 948
+    }
+   },
+   "47": {
+    "status": 200,
+    "json": {
+     "id": 47,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/47/",
+      "tags": [],
+      "download_url": "/media/original_images/vik.jpg"
+     },
+     "title": "Old buildings above Vik",
+     "width": 1400,
+     "height": 981
+    }
+   },
+   "48": {
+    "status": 200,
+    "json": {
+     "id": 48,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/48/",
+      "tags": [],
+      "download_url": "/media/original_images/Hofn.jpg"
+     },
+     "title": "Höfn from above",
+     "width": 1200,
+     "height": 800
+    }
+   },
+   "49": {
+    "status": 200,
+    "json": {
+     "id": 49,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/49/",
+      "tags": [],
+      "download_url": "/media/original_images/Akranes.jpg"
+     },
+     "title": "Akranes",
+     "width": 1200,
+     "height": 800
+    }
+   },
+   "51": {
+    "status": 200,
+    "json": {
+     "id": 51,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/51/",
+      "tags": [],
+      "download_url": "/media/original_images/muddy_waters_hUPkmSW.jpg"
+     },
+     "title": "Muddy Waters",
+     "width": 611,
+     "height": 672
+    }
+   },
+   "52": {
+    "status": 200,
+    "json": {
+     "id": 52,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/52/",
+      "tags": [],
+      "download_url": "/media/original_images/olivia_ava.jpeg"
+     },
+     "title": "Olivia Ava",
+     "width": 300,
+     "height": 294
+    }
+   },
+   "53": {
+    "status": 200,
+    "json": {
+     "id": 53,
+     "meta": {
+      "type": "wagtailimages.Image",
+      "detail_url": "http://127.0.0.1:8000/api/v2/images/53/",
+      "tags": [],
+      "download_url": "/media/original_images/lightnin_hopkins.jpg"
+     },
+     "title": "Lightnin' Hopkins",
+     "width": 150,
+     "height": 162
+    }
+   }
+  },
+  "/api/v2/documents/ (예제 데이터)": {
+   "status": 200,
+   "json": {
+    "meta": {
+     "total_count": 0
+    },
+    "items": []
+   }
+  },
+  "/api/v2/documents/ (문서 1개)": {
+   "status": 200,
+   "json": {
+    "meta": {
+     "total_count": 1
+    },
+    "items": [
+     {
+      "id": 1,
+      "meta": {
+       "type": "wagtaildocs.Document",
+       "detail_url": "http://127.0.0.1:8000/api/v2/documents/1/",
+       "tags": [],
+       "download_url": "http://127.0.0.1:8000/documents/1/keep-api.txt"
+      },
+      "title": "Test document"
+     }
+    ]
+   }
+  },
+  "문서 상세": {
+   "status": 200,
+   "json": {
+    "id": 1,
+    "meta": {
+     "type": "wagtaildocs.Document",
+     "detail_url": "http://127.0.0.1:8000/api/v2/documents/1/",
+     "tags": [],
+     "download_url": "http://127.0.0.1:8000/documents/1/keep-api.txt"
+    },
+    "title": "Test document"
+   }
+  }
+ }
+}

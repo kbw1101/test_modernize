@@ -1,0 +1,39 @@
+{
+ "test": "test_s4_02_location_open_status",
+ "keep": "§4 상세 화면 상단에 영업 상태 문구가 나온다: \"This location is currently open\" 또는 \"Sorry, this location is currently closed\".",
+ "observed": {
+  "월 08:59:59 (개점 1초 전)": [
+   "Sorry, this location is currently closed"
+  ],
+  "월 09:00:00 (개점 시각)": [
+   "This location is currently open"
+  ],
+  "월 12:00:00": [
+   "This location is currently open"
+  ],
+  "월 18:00:00 (폐점 시각)": [
+   "This location is currently open"
+  ],
+  "월 18:00:01 (폐점 1초 뒤)": [
+   "Sorry, this location is currently closed"
+  ],
+  "월 18:01:00 (폐점 1분 뒤)": [
+   "Sorry, this location is currently closed"
+  ],
+  "화 12:00 (TUES)": [
+   "Sorry, this location is currently closed"
+  ],
+  "수 12:00": [
+   "This location is currently open"
+  ],
+  "목 12:00 (THUR)": [
+   "Sorry, this location is currently closed"
+  ],
+  "일 12:00 (휴무)": [
+   "Sorry, this location is currently closed"
+  ],
+  "월 12:00, 월요일 Closed? 켬": [
+   "This location is currently open"
+  ]
+ }
+}

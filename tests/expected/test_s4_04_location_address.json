@@ -1,0 +1,55 @@
+{
+ "test": "test_s4_04_location_address",
+ "keep": "§4 주소가 줄바꿈 그대로 나온다.",
+ "observed": {
+  "/locations/new-york/": {
+   "저장된 줄 수": 4,
+   "화면": [
+    "Hof 2,",
+    "Lækjarhús,",
+    "785 Öræfi,",
+    "Iceland"
+   ]
+  },
+  "/locations/reykjavik/": {
+   "저장된 줄 수": 3,
+   "화면": [
+    "Laugavegur 36,",
+    "101 Reykjavík,",
+    "Iceland"
+   ]
+  },
+  "/locations/london/": {
+   "저장된 줄 수": 3,
+   "화면": [
+    "Klettsvegi 1,",
+    "870 Vík,",
+    "Iceland"
+   ]
+  },
+  "/locations/wellington/": {
+   "저장된 줄 수": 3,
+   "화면": [
+    "Eyravegur,",
+    "800 Selfoss,",
+    "Iceland"
+   ]
+  },
+  "/locations/hofn/": {
+   "저장된 줄 수": 3,
+   "화면": [
+    "Hafnarbraut,",
+    "780 Höfn í Hornafirði,",
+    "Iceland"
+   ]
+  },
+  "/locations/akranes/": {
+   "저장된 줄 수": 3,
+   "화면": [
+    "Skagabraut 43,",
+    "300 Akranes,",
+    "Iceland"
+   ]
+  }
+ }
+}

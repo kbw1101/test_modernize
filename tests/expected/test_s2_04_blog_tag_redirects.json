@@ -1,0 +1,22 @@
+{
+ "test": "test_s2_04_blog_tag_redirects",
+ "keep": "§2 없는 태그로 가거나 `/blog/tags/`로 가면 `/blog/`로 리다이렉트된다. 없는 태그일 때는 안내 메시지도 함께 나온다.",
+ "observed": {
+  "/blog/tags/": {
+   "응답": [
+    302,
+    "/blog/"
+   ],
+   "따라간 뒤 메시지": []
+  },
+  "/blog/tags/no-such-tag/": {
+   "응답": [
+    302,
+    "/blog/"
+   ],
+   "따라간 뒤 메시지": [
+    "There are no blog posts tagged with \"no-such-tag\""
+   ]
+  }
+ }
+}

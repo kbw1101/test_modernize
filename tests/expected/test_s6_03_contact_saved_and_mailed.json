@@ -1,0 +1,27 @@
+{
+ "test": "test_s6_03_contact_saved_and_mailed",
+ "keep": "§6 [추가] 보낸 내용이 제출 기록(FormSubmission)으로 저장되고, 설정된 수신 주소로 이메일이 발송된다(발신 주소, 수신 주소, 제목 사용).",
+ "observed": {
+  "제출 수": [
+   1,
+   2
+  ],
+  "저장된 내용": {
+   "subject": "Test Visitor",
+   "your_name": "Test Visitor",
+   "your_email": "visitor@example.com",
+   "purpose": "Comment",
+   "body": "Hello bakery, I love bread."
+  },
+  "메일": [
+   [
+    "Contact message from Wagtail Demo site",
+    "you@example.com",
+    [
+     "us@example.com"
+    ],
+    "Subject: Test Visitor\nYour Name: Test Visitor\nYour Email: visitor@example.com\nPurpose: Comment\nBody: Hello bakery, I love bread."
+   ]
+  ]
+ }
+}

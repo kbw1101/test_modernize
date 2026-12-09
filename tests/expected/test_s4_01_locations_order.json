@@ -1,0 +1,30 @@
+{
+ "test": "test_s4_01_locations_order",
+ "keep": "§4 목록은 매장 이름(title) 알파벳순이다.",
+ "observed": [
+  [
+   "Akranes",
+   "/locations/akranes/"
+  ],
+  [
+   "Hof",
+   "/locations/new-york/"
+  ],
+  [
+   "Höfn",
+   "/locations/hofn/"
+  ],
+  [
+   "Reykjavik",
+   "/locations/reykjavik/"
+  ],
+  [
+   "Selfoss",
+   "/locations/wellington/"
+  ],
+  [
+   "Vik",
+   "/locations/london/"
+  ]
+ ]
+}

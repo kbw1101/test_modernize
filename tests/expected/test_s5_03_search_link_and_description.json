@@ -1,0 +1,68 @@
+{
+ "test": "test_s5_03_search_link_and_description",
+ "keep": "§5 결과마다 링크와 search_description이 나온다.",
+ "observed": {
+  "Bagel (예제 데이터, 설명 없음)": [
+   [
+    "h",
+    1,
+    "Search results"
+   ],
+   [
+    "t",
+    "Search results"
+   ],
+   [
+    "t",
+    "You searched for “Bagel”"
+   ],
+   [
+    "a",
+    "Bagel",
+    "/breads/bagel/"
+   ],
+   [
+    "h",
+    4,
+    "Bread Bagel"
+   ],
+   [
+    "t",
+    "Bread Bagel"
+   ]
+  ],
+  "Bagel (설명 넣음)": [
+   [
+    "h",
+    1,
+    "Search results"
+   ],
+   [
+    "t",
+    "Search results"
+   ],
+   [
+    "t",
+    "You searched for “Bagel”"
+   ],
+   [
+    "a",
+    "Bagel",
+    "/breads/bagel/"
+   ],
+   [
+    "h",
+    4,
+    "Bread Bagel"
+   ],
+   [
+    "t",
+    "Bread Bagel"
+   ],
+   [
+    "t",
+    "A ring shaped bread."
+   ]
+  ]
+ }
+}

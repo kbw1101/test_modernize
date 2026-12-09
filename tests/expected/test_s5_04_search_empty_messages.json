@@ -1,0 +1,51 @@
+{
+ "test": "test_s5_04_search_empty_messages",
+ "keep": "§5 결과가 없으면 \"No results found\", 검색어가 없으면 \"You didn’t search for anything!\"이 나온다.",
+ "observed": {
+  "/search/?q=zzzqqxx": [
+   [
+    "h",
+    1,
+    "Search results"
+   ],
+   [
+    "t",
+    "Search results"
+   ],
+   [
+    "t",
+    "No results found"
+   ]
+  ],
+  "/search/": [
+   [
+    "h",
+    1,
+    "Search results"
+   ],
+   [
+    "t",
+    "Search results"
+   ],
+   [
+    "t",
+    "You didn’t search for anything!"
+   ]
+  ],
+  "/search/?q=": [
+   [
+    "h",
+    1,
+    "Search results"
+   ],
+   [
+    "t",
+    "Search results"
+   ],
+   [
+    "t",
+    "You didn’t search for anything!"
+   ]
+  ]
+ }
+}

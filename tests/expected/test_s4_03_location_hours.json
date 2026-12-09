@@ -1,0 +1,265 @@
+{
+ "test": "test_s4_03_location_hours",
+ "keep": "§4 영업시간 목록이 나온다. 휴무일은 \"Closed\"로, 시각이 비어 있으면 그 자리만 비운다. `<time itemprop=\"openingHours\">` 마크업도 유지한다.",
+ "observed": {
+  "/locations/new-york/": [
+   [
+    "openingHours",
+    "MON: 08:00 - 18:00 UTC",
+    "MON: 8 a.m. - 6 p.m."
+   ],
+   [
+    "openingHours",
+    "TUES: 08:00 - 20:00 UTC",
+    "TUES: 8 a.m. - 8 p.m."
+   ],
+   [
+    "openingHours",
+    "WED: 08:00 - 20:00 UTC",
+    "WED: 8 a.m. - 8 p.m."
+   ],
+   [
+    "openingHours",
+    "THUR: 08:00 - 17:00 UTC",
+    "THUR: 8 a.m. - 5 p.m."
+   ],
+   [
+    "openingHours",
+    "FRI: 08:00 - 17:00 UTC",
+    "FRI: 8 a.m. - 5 p.m."
+   ],
+   [
+    "openingHours",
+    "SAT: -- - -- UTC",
+    "SAT: Closed"
+   ],
+   [
+    "openingHours",
+    "SUN: -- - -- UTC",
+    "SUN: Closed"
+   ]
+  ],
+  "/locations/reykjavik/": [
+   [
+    "openingHours",
+    "MON: 09:00 - 18:00 UTC",
+    "MON: 9 a.m. - 6 p.m."
+   ],
+   [
+    "openingHours",
+    "TUES: 09:00 - 20:00 UTC",
+    "TUES: 9 a.m. - 8 p.m."
+   ],
+   [
+    "openingHours",
+    "WED: 06:00 - 18:00 UTC",
+    "WED: 6 a.m. - 6 p.m."
+   ],
+   [
+    "openingHours",
+    "THUR: 09:00 - 22:00 UTC",
+    "THUR: 9 a.m. - 10 p.m."
+   ],
+   [
+    "openingHours",
+    "FRI: 09:00 - 18:00 UTC",
+    "FRI: 9 a.m. - 6 p.m."
+   ],
+   [
+    "openingHours",
+    "SAT: 09:00 - 13:00 UTC",
+    "SAT: 9 a.m. - 1 p.m."
+   ],
+   [
+    "openingHours",
+    "SUN: -- - -- UTC",
+    "SUN: Closed"
+   ]
+  ],
+  "/locations/london/": [
+   [
+    "openingHours",
+    "MON: 06:00 - 20:00 UTC",
+    "MON: 6 a.m. - 8 p.m."
+   ],
+   [
+    "openingHours",
+    "TUES: 05:00 - 21:00 UTC",
+    "TUES: 5 a.m. - 9 p.m."
+   ],
+   [
+    "openingHours",
+    "WED: 08:00 - 18:00 UTC",
+    "WED: 8 a.m. - 6 p.m."
+   ],
+   [
+    "openingHours",
+    "THUR: 07:00 - 19:00 UTC",
+    "THUR: 7 a.m. - 7 p.m."
+   ],
+   [
+    "openingHours",
+    "FRI: -- - -- UTC",
+    "FRI: Closed"
+   ],
+   [
+    "openingHours",
+    "SAT: 07:00 - 19:00 UTC",
+    "SAT: 7 a.m. - 7 p.m."
+   ],
+   [
+    "openingHours",
+    "SUN: 09:00 - 12:00 UTC",
+    "SUN: 9 a.m. - noon"
+   ]
+  ],
+  "/locations/wellington/": [
+   [
+    "openingHours",
+    "MON: 08:00 - 18:00 UTC",
+    "MON: 8 a.m. - 6 p.m."
+   ],
+   [
+    "openingHours",
+    "TUES: -- - -- UTC",
+    "TUES: Closed"
+   ],
+   [
+    "openingHours",
+    "WED: 09:00 - 18:00 UTC",
+    "WED: 9 a.m. - 6 p.m."
+   ],
+   [
+    "openingHours",
+    "THUR: 09:00 - 18:00 UTC",
+    "THUR: 9 a.m. - 6 p.m."
+   ],
+   [
+    "openingHours",
+    "FRI: 09:00 - 18:00 UTC",
+    "FRI: 9 a.m. - 6 p.m."
+   ],
+   [
+    "openingHours",
+    "SAT: 07:00 - 13:00 UTC",
+    "SAT: 7 a.m. - 1 p.m."
+   ],
+   [
+    "openingHours",
+    "SUN: -- - -- UTC",
+    "SUN: Closed"
+   ]
+  ],
+  "/locations/hofn/": [
+   [
+    "openingHours",
+    "MON: 09:00 - 18:00 UTC",
+    "MON: 9 a.m. - 6 p.m."
+   ],
+   [
+    "openingHours",
+    "TUES: 09:00 - 20:00 UTC",
+    "TUES: 9 a.m. - 8 p.m."
+   ],
+   [
+    "openingHours",
+    "WED: 06:00 - 18:00 UTC",
+    "WED: 6 a.m. - 6 p.m."
+   ],
+   [
+    "openingHours",
+    "THUR: 09:00 - 22:00 UTC",
+    "THUR: 9 a.m. - 10 p.m."
+   ],
+   [
+    "openingHours",
+    "FRI: 09:00 - 18:00 UTC",
+    "FRI: 9 a.m. - 6 p.m."
+   ],
+   [
+    "openingHours",
+    "SAT: 09:00 - 13:00 UTC",
+    "SAT: 9 a.m. - 1 p.m."
+   ],
+   [
+    "openingHours",
+    "SUN: -- - -- UTC",
+    "SUN: Closed"
+   ]
+  ],
+  "/locations/akranes/": [
+   [
+    "openingHours",
+    "MON: 09:00 - 18:00 UTC",
+    "MON: 9 a.m. - 6 p.m."
+   ],
+   [
+    "openingHours",
+    "TUES: 09:00 - 20:00 UTC",
+    "TUES: 9 a.m. - 8 p.m."
+   ],
+   [
+    "openingHours",
+    "WED: 06:00 - 18:00 UTC",
+    "WED: 6 a.m. - 6 p.m."
+   ],
+   [
+    "openingHours",
+    "THUR: 09:00 - 22:00 UTC",
+    "THUR: 9 a.m. - 10 p.m."
+   ],
+   [
+    "openingHours",
+    "FRI: 09:00 - 18:00 UTC",
+    "FRI: 9 a.m. - 6 p.m."
+   ],
+   [
+    "openingHours",
+    "SAT: 09:00 - 13:00 UTC",
+    "SAT: 9 a.m. - 1 p.m."
+   ],
+   [
+    "openingHours",
+    "SUN: -- - -- UTC",
+    "SUN: Closed"
+   ]
+  ],
+  "레이캬비크 수요일 개점 시각 비움": [
+   [
+    "openingHours",
+    "MON: 09:00 - 18:00 UTC",
+    "MON: 9 a.m. - 6 p.m."
+   ],
+   [
+    "openingHours",
+    "TUES: 09:00 - 20:00 UTC",
+    "TUES: 9 a.m. - 8 p.m."
+   ],
+   [
+    "openingHours",
+    "WED: -- - 18:00 UTC",
+    "WED: - 6 p.m."
+   ],
+   [
+    "openingHours",
+    "THUR: 09:00 - 22:00 UTC",
+    "THUR: 9 a.m. - 10 p.m."
+   ],
+   [
+    "openingHours",
+    "FRI: 09:00 - 18:00 UTC",
+    "FRI: 9 a.m. - 6 p.m."
+   ],
+   [
+    "openingHours",
+    "SAT: 09:00 - 13:00 UTC",
+    "SAT: 9 a.m. - 1 p.m."
+   ],
+   [
+    "openingHours",
+    "SUN: -- - -- UTC",
+    "SUN: Closed"
+   ]
+  ]
+ }
+}

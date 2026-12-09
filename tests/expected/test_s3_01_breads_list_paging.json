@@ -1,0 +1,164 @@
+{
+ "test": "test_s3_01_breads_list_paging",
+ "keep": "§3 목록은 첫 게시일 최신순이고 한 페이지에 12개다. `?page=` 값이 숫자가 아니면 1쪽을, 범위를 넘으면 마지막 쪽을 보여 준다.",
+ "observed": {
+  "예제 데이터 11개": [
+   [
+    "Bolani Origin Afghanistan Type Flatbread",
+    "/breads/bolani/"
+   ],
+   [
+    "Black bread Origin Scandinavia Type Rye bread",
+    "/breads/black-bread/"
+   ],
+   [
+    "Bhakri Origin India Pakistan Type Unleavened Flatbread",
+    "/breads/bhakri/"
+   ],
+   [
+    "Bazin Origin Libya Type Unleavened bread",
+    "/breads/bazin/"
+   ],
+   [
+    "Bammy Origin Jamaica Type Flatbread",
+    "/breads/bammy/"
+   ],
+   [
+    "Baguette Origin France Type Yeast bread",
+    "/breads/baguette-french-stick-french-bread/"
+   ],
+   [
+    "Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread",
+    "/breads/bagel/"
+   ],
+   [
+    "Arepa Origin South America (Northern) Type Cornbread",
+    "/breads/arepa/"
+   ],
+   [
+    "Appam Origin India (Kerala) Sri Lanka Type Varies widely",
+    "/breads/appam-hoppers/"
+   ],
+   [
+    "Anpan Origin Japan Type Sweet bun",
+    "/breads/anpan/"
+   ],
+   [
+    "Anadama Origin United States (New England) Type Yeast bread",
+    "/breads/anadama-bread/"
+   ]
+  ],
+  "13개 /breads/": [
+   [
+    "Test Loaf 02",
+    "/breads/test-loaf-02/"
+   ],
+   [
+    "Test Loaf 01",
+    "/breads/test-loaf-01/"
+   ],
+   [
+    "Bolani Origin Afghanistan Type Flatbread",
+    "/breads/bolani/"
+   ],
+   [
+    "Black bread Origin Scandinavia Type Rye bread",
+    "/breads/black-bread/"
+   ],
+   [
+    "Bhakri Origin India Pakistan Type Unleavened Flatbread",
+    "/breads/bhakri/"
+   ],
+   [
+    "Bazin Origin Libya Type Unleavened bread",
+    "/breads/bazin/"
+   ],
+   [
+    "Bammy Origin Jamaica Type Flatbread",
+    "/breads/bammy/"
+   ],
+   [
+    "Baguette Origin France Type Yeast bread",
+    "/breads/baguette-french-stick-french-bread/"
+   ],
+   [
+    "Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread",
+    "/breads/bagel/"
+   ],
+   [
+    "Arepa Origin South America (Northern) Type Cornbread",
+    "/breads/arepa/"
+   ],
+   [
+    "Appam Origin India (Kerala) Sri Lanka Type Varies widely",
+    "/breads/appam-hoppers/"
+   ],
+   [
+    "Anpan Origin Japan Type Sweet bun",
+    "/breads/anpan/"
+   ]
+  ],
+  "13개 /breads/?page=2": [
+   [
+    "Anadama Origin United States (New England) Type Yeast bread",
+    "/breads/anadama-bread/"
+   ]
+  ],
+  "13개 /breads/?page=abc": [
+   [
+    "Test Loaf 02",
+    "/breads/test-loaf-02/"
+   ],
+   [
+    "Test Loaf 01",
+    "/breads/test-loaf-01/"
+   ],
+   [
+    "Bolani Origin Afghanistan Type Flatbread",
+    "/breads/bolani/"
+   ],
+   [
+    "Black bread Origin Scandinavia Type Rye bread",
+    "/breads/black-bread/"
+   ],
+   [
+    "Bhakri Origin India Pakistan Type Unleavened Flatbread",
+    "/breads/bhakri/"
+   ],
+   [
+    "Bazin Origin Libya Type Unleavened bread",
+    "/breads/bazin/"
+   ],
+   [
+    "Bammy Origin Jamaica Type Flatbread",
+    "/breads/bammy/"
+   ],
+   [
+    "Baguette Origin France Type Yeast bread",
+    "/breads/baguette-french-stick-french-bread/"
+   ],
+   [
+    "Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread",
+    "/breads/bagel/"
+   ],
+   [
+    "Arepa Origin South America (Northern) Type Cornbread",
+    "/breads/arepa/"
+   ],
+   [
+    "Appam Origin India (Kerala) Sri Lanka Type Varies widely",
+    "/breads/appam-hoppers/"
+   ],
+   [
+    "Anpan Origin Japan Type Sweet bun",
+    "/breads/anpan/"
+   ]
+  ],
+  "13개 /breads/?page=999": [
+   [
+    "Anadama Origin United States (New England) Type Yeast bread",
+    "/breads/anadama-bread/"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "test": "test_s5_02_search_labels",
+ "keep": "§5 결과마다 앞에 \"Blog post:\", \"Location:\", \"Bread\"가 붙는다. \"Bread\"에는 콜론이 없는데, 이것도 지금 그대로 유지한다.",
+ "observed": {
+  "bread": [
+   "Bread Bagel",
+   "Bread Black bread",
+   "Blog post: Bread and Circuses",
+   "Blog post: The Great Icelandic Baking Show",
+   "Blog post: The Joy of (Baking) Soda",
+   "Blog post: The Greatest Thing Since Sliced Bread"
+  ],
+  "Iceland": [
+   "Location: Hof",
+   "Location: Reykjavik",
+   "Location: Vik",
+   "Location: Selfoss",
+   "Location: Höfn",
+   "Location: Akranes",
+   "Blog post: The Great Icelandic Baking Show"
+  ],
+  "Bagel": [
+   "Bread Bagel"
+  ],
+  "yeast": [
+   "Blog post: Tracking Wild Yeast"
+  ]
+ }
+}

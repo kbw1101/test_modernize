@@ -1,0 +1,125 @@
+{
+ "test": "test_s3_03_bread_detail_meta",
+ "keep": "§3 상세 화면에 원산지(Origin), 종류(Type), [추가] 재료 목록(Ingredients)이 나오고, 값이 없으면 그 항목은 숨겨진다.",
+ "observed": {
+  "/breads/anadama-bread/": {
+   "Origin": [
+    "United States (New England)"
+   ],
+   "Type": [
+    "Yeast bread"
+   ],
+   "Ingredients": null
+  },
+  "/breads/anpan/": {
+   "Origin": [
+    "Japan"
+   ],
+   "Type": [
+    "Sweet bun"
+   ],
+   "Ingredients": null
+  },
+  "/breads/appam-hoppers/": {
+   "Origin": [
+    "India (Kerala) Sri Lanka"
+   ],
+   "Type": [
+    "Varies widely"
+   ],
+   "Ingredients": null
+  },
+  "/breads/arepa/": {
+   "Origin": [
+    "South America (Northern)"
+   ],
+   "Type": [
+    "Cornbread"
+   ],
+   "Ingredients": null
+  },
+  "/breads/bagel/": {
+   "Origin": [
+    "Polish/Ashkenazi Jewish"
+   ],
+   "Type": [
+    "Yeast bread"
+   ],
+   "Ingredients": null
+  },
+  "/breads/baguette-french-stick-french-bread/": {
+   "Origin": [
+    "France"
+   ],
+   "Type": [
+    "Yeast bread"
+   ],
+   "Ingredients": null
+  },
+  "/breads/bammy/": {
+   "Origin": [
+    "Jamaica"
+   ],
+   "Type": [
+    "Flatbread"
+   ],
+   "Ingredients": null
+  },
+  "/breads/bazin/": {
+   "Origin": [
+    "Libya"
+   ],
+   "Type": [
+    "Unleavened bread"
+   ],
+   "Ingredients": null
+  },
+  "/breads/bhakri/": {
+   "Origin": [
+    "India Pakistan"
+   ],
+   "Type": [
+    "Unleavened Flatbread"
+   ],
+   "Ingredients": null
+  },
+  "/breads/black-bread/": {
+   "Origin": [
+    "Scandinavia"
+   ],
+   "Type": [
+    "Rye bread"
+   ],
+   "Ingredients": null
+  },
+  "/breads/bolani/": {
+   "Origin": [
+    "Afghanistan"
+   ],
+   "Type": [
+    "Flatbread"
+   ],
+   "Ingredients": null
+  },
+  "bagel에 재료 5개": {
+   "Origin": [
+    "Polish/Ashkenazi Jewish"
+   ],
+   "Type": [
+    "Yeast bread"
+   ],
+   "Ingredients": [
+    "Yeast",
+    "Flour",
+    "Water",
+    "Cinnamon",
+    "Salt"
+   ]
+  },
+  "anpan 값 비움": {
+   "Origin": null,
+   "Type": null,
+   "Ingredients": null
+  }
+ }
+}

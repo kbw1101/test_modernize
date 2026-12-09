@@ -66,6 +66,7 @@
 ## 5. 검색 `/search/?q=`
 
 - [ ] 검색 대상은 **블로그 글 · 빵 · 매장 세 종류뿐**이고, 공개된 페이지만 나온다. 매장은 주소와 본문으로도 검색되고, 글과 빵은 본문으로도 검색된다.
+  - ⚠ **원본 버그 — 올린 뒤 없어짐(사람이 받아들임, 2026-12-09).** 원본(Wagtail 2.16 SQLite 검색)은 검색 색인 결과를 객체 번호(object_id)로만 이어 붙이고 종류(content type)를 보지 않았다. 그래서 "bread"로 찾으면 이미지 #39 "Rye Bread"가 걸려 **페이지 #39 Bagel**이 결과에 끼었다(Bagel의 제목 · 본문에는 "bread"가 없다). Wagtail 8.1(modelsearch)에서는 Bagel이 나오지 않는다. `/api/v2/pages/?search=bread`도 같다(결과 6 → 5개, 순서는 새 검색의 순위). 기대값 파일은 그대로 두고, 테스트가 비교할 때만 원본 결과에서 Bagel(#39)을 빼고 비교한다(사람이 정함, 2026-12-09). 근거: `tests/test_keep.py`의 `without_rye_bread_bagel` · `api_search_without_bagel`, `tests/support.py`의 `check(accepted=…)`. API 검색은 순서를 빼고(id 순) 항목의 키와 값을 비교한다.
 - [ ] 결과마다 앞에 "Blog post:", "Location:", "Bread"가 붙는다. "Bread"에는 콜론이 없는데, 이것도 지금 그대로 유지한다.
 - [ ] 결과마다 링크와 search_description이 나온다.
 - [ ] 결과가 없으면 "No results found", 검색어가 없으면 "You didn’t search for anything!"이 나온다.
@@ -90,6 +91,8 @@
   - 기본 키: `meta.total_count`, `items[].id`, `meta.type`, `detail_url`, `html_url`, `slug`, `first_published_at`, `title` 등
   - ⚠ 모델에 `api_fields`가 정의돼 있지 않아서 지금은 **Wagtail 기본 필드만 나온다**. 새 Wagtail이 기본으로 넣는 meta 필드(locale, parent, alias_of 등)가 늘거나 줄 수 있다. **업그레이드 전에 현재 응답을 스냅샷으로 떠 두고, 업그레이드 후 차이를 비교**해야 한다.
 - [ ] 쿼리 파라미터가 지금처럼 동작한다: `?type=blog.BlogPage`, `fields=`, `child_of=`, `limit`, `offset`, `order`, `search`. detail_url과 html_url의 호스트는 `127.0.0.1:8000` 사이트 설정을 따른다.
+  - `order=`로 정렬할 때 값이 같은 페이지는 **id 오름차순**으로 나온다. 원본은 DB가 우연히 이 순서로 냈고, 올린 뒤에는 `bakerydemo/api.py`의 `StableOrderingFilter`가 id를 마지막 정렬 키로 붙여 이 순서를 지킨다(예: 첫 게시 시각이 같은 Reykjavik · Höfn · Akranes).
+  - `search=`는 위 §5의 원본 버그가 없어져 결과가 달라진다(§5 참고).
 - [ ] **[추가]** `/api/v2/images/`와 `/api/v2/documents/` 엔드포인트도 같은 규칙을 지킨다. request.md에는 없지만 라우터(`bakerydemo/api.py`)에 등록돼 있다.
 - [ ] **[추가]** `/sitemap.xml`에 공개된 페이지 URL이 모두 나온다(검색엔진용).
 - [ ] **[추가]** `/documents/<id>/<파일명>`으로 문서를 받을 수 있다.

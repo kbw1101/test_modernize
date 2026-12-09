@@ -1,0 +1,30 @@
+{
+ "test": "test_s0_01_logo_goes_home",
+ "keep": "§0 상단 로고 \"The Wagtail Bakery\"를 누르면 `/`로 간다.",
+ "observed": {
+  "/": [
+   [
+    "The Wagtail Bakery",
+    "/"
+   ]
+  ],
+  "/breads/": [
+   [
+    "The Wagtail Bakery",
+    "/"
+   ]
+  ],
+  "/blog/wild-yeast/": [
+   [
+    "The Wagtail Bakery",
+    "/"
+   ]
+  ],
+  "/search/?q=bread": [
+   [
+    "The Wagtail Bakery",
+    "/"
+   ]
+  ]
+ }
+}

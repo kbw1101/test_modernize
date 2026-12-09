@@ -1,0 +1,70 @@
+{
+ "test": "test_s0_07_breadcrumbs",
+ "keep": "§0 경로 표시(breadcrumb)는 홈 아이콘부터 상위 페이지들, 현재 페이지 순으로 나온다. 홈에서는 나오지 않는다.",
+ "observed": {
+  "/": null,
+  "/breads/": {
+   "links": [
+    [
+     "Home",
+     "/"
+    ]
+   ],
+   "lines": [
+    "Home",
+    "Breads"
+   ]
+  },
+  "/breads/bagel/": {
+   "links": [
+    [
+     "Home",
+     "/"
+    ],
+    [
+     "Breads",
+     "/breads/"
+    ]
+   ],
+   "lines": [
+    "Home",
+    "Breads",
+    "Bagel"
+   ]
+  },
+  "/blog/wild-yeast/": {
+   "links": [
+    [
+     "Home",
+     "/"
+    ],
+    [
+     "Blog",
+     "/blog/"
+    ]
+   ],
+   "lines": [
+    "Home",
+    "Blog",
+    "Tracking Wild Yeast"
+   ]
+  },
+  "/locations/reykjavik/": {
+   "links": [
+    [
+     "Home",
+     "/"
+    ],
+    [
+     "Locations",
+     "/locations/"
+    ]
+   ],
+   "lines": [
+    "Home",
+    "Locations",
+    "Reykjavik"
+   ]
+  }
+ }
+}

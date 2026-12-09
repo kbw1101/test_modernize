@@ -1,0 +1,50 @@
+{
+ "test": "test_s3_02_breads_pagination_links",
+ "keep": "§3 페이지 이동은 previous/next와 쪽 번호로 한다. 현재 쪽에는 링크가 없다.",
+ "observed": {
+  "/breads/": {
+   "links": [
+    [
+     "previous",
+     null
+    ],
+    [
+     "2",
+     "?page=&page=2"
+    ],
+    [
+     "next",
+     "?page=2"
+    ]
+   ],
+   "lines": [
+    "previous",
+    "1 (current)",
+    "2",
+    "next"
+   ]
+  },
+  "/breads/?page=2": {
+   "links": [
+    [
+     "previous",
+     "?page=1"
+    ],
+    [
+     "1",
+     "?page=&page=1"
+    ],
+    [
+     "next",
+     null
+    ]
+   ],
+   "lines": [
+    "previous",
+    "1",
+    "2 (current)",
+    "next"
+   ]
+  }
+ }
+}

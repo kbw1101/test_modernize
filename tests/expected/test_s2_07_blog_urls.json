@@ -1,0 +1,42 @@
+{
+ "test": "test_s2_07_blog_urls",
+ "keep": "§2 글 6개의 URL이 그대로다. 예: `/blog/wild-yeast/`",
+ "observed": {
+  "/blog/wild-yeast/": [
+   200,
+   [
+    "Tracking Wild Yeast"
+   ]
+  ],
+  "/blog/bread-circuses/": [
+   200,
+   [
+    "Bread and Circuses"
+   ]
+  ],
+  "/blog/icelandic-baking/": [
+   200,
+   [
+    "The Great Icelandic Baking Show"
+   ]
+  ],
+  "/blog/joy-baking-soda/": [
+   200,
+   [
+    "The Joy of (Baking) Soda"
+   ]
+  ],
+  "/blog/sliced-bread/": [
+   200,
+   [
+    "The Greatest Thing Since Sliced Bread"
+   ]
+  ],
+  "/blog/desserts-benefits/": [
+   200,
+   [
+    "Desserts with Benefits"
+   ]
+  ]
+ }
+}

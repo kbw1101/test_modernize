@@ -1,0 +1,66 @@
+{
+ "test": "test_s0_04_menu_dropdown",
+ "keep": "§0 하위 페이지가 메뉴에 표시돼 있으면 드롭다운이 생긴다. 지금 데이터에는 해당 페이지가 없지만 기능은 남아 있어야 한다.",
+ "observed": {
+  "예제 데이터": [
+   [
+    "Breads",
+    "/breads/"
+   ],
+   [
+    "Locations",
+    "/locations/"
+   ],
+   [
+    "Blog",
+    "/blog/"
+   ],
+   [
+    "Gallery",
+    "/gallery/"
+   ],
+   [
+    "Contact Us",
+    "/contact-us/"
+   ],
+   [
+    "About",
+    "/about/"
+   ]
+  ],
+  "블로그 글 wild-yeast를 메뉴에 표시": [
+   [
+    "Breads",
+    "/breads/"
+   ],
+   [
+    "Locations",
+    "/locations/"
+   ],
+   [
+    "Blog",
+    "/blog/"
+   ],
+   [
+    "",
+    null
+   ],
+   [
+    "Tracking Wild Yeast",
+    "/blog/wild-yeast/"
+   ],
+   [
+    "Gallery",
+    "/gallery/"
+   ],
+   [
+    "Contact Us",
+    "/contact-us/"
+   ],
+   [
+    "About",
+    "/about/"
+   ]
+  ]
+ }
+}

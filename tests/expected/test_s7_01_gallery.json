@@ -1,0 +1,129 @@
+{
+ "test": "test_s7_01_gallery",
+ "keep": "§7 갤러리 `/gallery/`: 선택한 컬렉션의 이미지가 285×200 썸네일과 제목으로 나온다.",
+ "observed": [
+  [
+   "h",
+   1,
+   "Gallery"
+  ],
+  [
+   "t",
+   "Gallery"
+  ],
+  [
+   "t",
+   "Some of our best-baked images, from around the world."
+  ],
+  [
+   "img",
+   285,
+   200,
+   "fill-285x200"
+  ],
+  [
+   "t",
+   "Breads 1"
+  ],
+  [
+   "img",
+   285,
+   200,
+   "fill-285x200"
+  ],
+  [
+   "t",
+   "Breads 2"
+  ],
+  [
+   "img",
+   285,
+   200,
+   "fill-285x200"
+  ],
+  [
+   "t",
+   "Breads 3"
+  ],
+  [
+   "img",
+   285,
+   200,
+   "fill-285x200"
+  ],
+  [
+   "t",
+   "Breads 4"
+  ],
+  [
+   "img",
+   285,
+   200,
+   "fill-285x200"
+  ],
+  [
+   "t",
+   "Breads 5"
+  ],
+  [
+   "img",
+   285,
+   200,
+   "fill-285x200"
+  ],
+  [
+   "t",
+   "Breads 6"
+  ],
+  [
+   "img",
+   285,
+   200,
+   "fill-285x200"
+  ],
+  [
+   "t",
+   "Yeast"
+  ],
+  [
+   "img",
+   285,
+   200,
+   "fill-285x200"
+  ],
+  [
+   "t",
+   "Bedouins"
+  ],
+  [
+   "img",
+   285,
+   200,
+   "fill-285x200"
+  ],
+  [
+   "t",
+   "Ølandshvedebrød"
+  ],
+  [
+   "img",
+   285,
+   200,
+   "fill-285x200"
+  ],
+  [
+   "t",
+   "Soda Bread"
+  ],
+  [
+   "img",
+   285,
+   200,
+   "fill-285x200"
+  ],
+  [
+   "t",
+   "Sandwich Bread"
+  ]
+ ]
+}
