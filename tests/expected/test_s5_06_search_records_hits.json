@@ -1,0 +1,16 @@
+{
+ "test": "test_s5_06_search_records_hits",
+ "keep": "§5 [추가] 검색어를 조회수에 기록한다.",
+ "observed": {
+  "bagel 조회수": [
+   0,
+   2
+  ],
+  "기록된 검색어": [
+   "bagel",
+   "chocolate",
+   "circus",
+   "london"
+  ]
+ }
+}

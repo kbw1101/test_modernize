@@ -1,0 +1,38 @@
+{
+ "test": "test_s2_02_blog_tag_list",
+ "keep": "§2 목록 위에 하위 글들의 태그 전체가 중복 없이 정렬돼 나온다.",
+ "observed": [
+  [
+   "baking",
+   "/blog/tags/baking"
+  ],
+  [
+   "dessert",
+   "/blog/tags/dessert"
+  ],
+  [
+   "fermentation",
+   "/blog/tags/fermentation"
+  ],
+  [
+   "fire",
+   "/blog/tags/fire"
+  ],
+  [
+   "grain",
+   "/blog/tags/grain"
+  ],
+  [
+   "sandwich",
+   "/blog/tags/sandwich"
+  ],
+  [
+   "soda",
+   "/blog/tags/soda"
+  ],
+  [
+   "yeast",
+   "/blog/tags/yeast"
+  ]
+ ]
+}

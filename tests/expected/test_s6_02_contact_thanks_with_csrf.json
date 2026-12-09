@@ -1,0 +1,29 @@
+{
+ "test": "test_s6_02_contact_thanks_with_csrf",
+ "keep": "§6 CSRF 토큰과 함께 POST로 보내면 감사 화면(thank_you_text)이 나온다.",
+ "observed": {
+  "토큰 없이": 403,
+  "토큰과 함께": [
+   200,
+   [
+    [
+     "h",
+     1,
+     "Contact Us"
+    ],
+    [
+     "t",
+     "Contact Us"
+    ],
+    [
+     "t",
+     "Thanks!"
+    ],
+    [
+     "t",
+     "We've received your message and will get back to you shortly."
+    ]
+   ]
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "test": "test_s8_05_document_download",
+ "keep": "§8 [추가] `/documents/<id>/<파일명>`으로 문서를 받을 수 있다.",
+ "observed": {
+  "주소": "/documents/<id>/keep-download.txt",
+  "상태": 200,
+  "내용": "hello bakery\n",
+  "Content-Disposition": "attachment; filename=\"keep-download.txt\""
+ }
+}

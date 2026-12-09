@@ -1,0 +1,65 @@
+{
+ "test": "test_s8_06_external_calls",
+ "keep": "§8 [추가] 외부 서비스 호출: Google Maps JS API(키는 settings), 본문 임베드 블록의 oEmbed 공급자 호출.",
+ "observed": {
+  "Google Maps": {
+   "/locations/new-york/": [
+    {
+     "주소": "https://maps.googleapis.com/maps/api/js",
+     "파라미터": {
+      "key": "settings.GOOGLE_MAP_API_KEY와 같음",
+      "callback": "initMap"
+     }
+    }
+   ],
+   "/locations/reykjavik/": [
+    {
+     "주소": "https://maps.googleapis.com/maps/api/js",
+     "파라미터": {
+      "key": "settings.GOOGLE_MAP_API_KEY와 같음",
+      "callback": "initMap"
+     }
+    }
+   ],
+   "/locations/london/": [
+    {
+     "주소": "https://maps.googleapis.com/maps/api/js",
+     "파라미터": {
+      "key": "settings.GOOGLE_MAP_API_KEY와 같음",
+      "callback": "initMap"
+     }
+    }
+   ],
+   "/locations/wellington/": [
+    {
+     "주소": "https://maps.googleapis.com/maps/api/js",
+     "파라미터": {
+      "key": "settings.GOOGLE_MAP_API_KEY와 같음",
+      "callback": "initMap"
+     }
+    }
+   ],
+   "/locations/hofn/": [
+    {
+     "주소": "https://maps.googleapis.com/maps/api/js",
+     "파라미터": {
+      "key": "settings.GOOGLE_MAP_API_KEY와 같음",
+      "callback": "initMap"
+     }
+    }
+   ],
+   "/locations/akranes/": [
+    {
+     "주소": "https://maps.googleapis.com/maps/api/js",
+     "파라미터": {
+      "key": "settings.GOOGLE_MAP_API_KEY와 같음",
+      "callback": "initMap"
+     }
+    }
+   ]
+  },
+  "oEmbed 공급자에 요청한 URL": [
+   "https://www.youtube.com/watch?v=SGJFWirQ3ks"
+  ]
+ }
+}

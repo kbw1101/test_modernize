@@ -1,0 +1,35 @@
+{
+ "test": "test_s0_06_header_search_goes_to_search",
+ "keep": "§0 헤더 검색창에 입력하면 `GET /search?q=…`로 이동한다.",
+ "observed": {
+  "헤더의 폼": [
+   {
+    "method": "get",
+    "action": "/search",
+    "fields": [
+     [
+      "q",
+      "text",
+      null
+     ]
+    ]
+   }
+  ],
+  "/search?q=bread": [
+   301,
+   "/search/?q=bread"
+  ],
+  "따라간 뒤": [
+   [
+    [
+     "/search/?q=bread",
+     301
+    ]
+   ],
+   200,
+   [
+    "You searched for “bread”"
+   ]
+  ]
+ }
+}

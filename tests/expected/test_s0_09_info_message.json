@@ -1,0 +1,18 @@
+{
+ "test": "test_s0_09_info_message",
+ "keep": "§0 안내 메시지가 뜬다. 예: 없는 태그로 들어가면 \"There are no blog posts tagged with …\"가 나온다.",
+ "observed": {
+  "없는 태그로 감": [
+   [
+    [
+     "/blog/",
+     302
+    ]
+   ],
+   [
+    "There are no blog posts tagged with \"no-such-tag\""
+   ]
+  ],
+  "다음 화면(메시지는 한 번만)": []
+ }
+}

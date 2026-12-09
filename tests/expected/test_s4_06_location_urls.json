@@ -1,0 +1,42 @@
+{
+ "test": "test_s4_06_location_urls",
+ "keep": "§4 매장 6곳의 URL이 그대로다. 예: `/locations/new-york/`의 제목은 \"Hof\"다.",
+ "observed": {
+  "/locations/new-york/": [
+   200,
+   [
+    "Hof"
+   ]
+  ],
+  "/locations/reykjavik/": [
+   200,
+   [
+    "Reykjavik"
+   ]
+  ],
+  "/locations/london/": [
+   200,
+   [
+    "Vik"
+   ]
+  ],
+  "/locations/wellington/": [
+   200,
+   [
+    "Selfoss"
+   ]
+  ],
+  "/locations/hofn/": [
+   200,
+   [
+    "Höfn"
+   ]
+  ],
+  "/locations/akranes/": [
+   200,
+   [
+    "Akranes"
+   ]
+  ]
+ }
+}

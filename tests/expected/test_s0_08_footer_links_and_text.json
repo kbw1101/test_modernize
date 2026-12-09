@@ -1,0 +1,46 @@
+{
+ "test": "test_s0_08_footer_links_and_text",
+ "keep": "§0 푸터에 GitHub · Twitter · wagtail.org 링크가 있고, 그 밑에 관리자가 등록한 푸터 문구(FooterText)가 나온다.",
+ "observed": {
+  "/": {
+   "푸터 링크": [
+    [
+     "",
+     "https://github.com/wagtail/wagtail"
+    ],
+    [
+     "",
+     "https://twitter.com/wagtailcms"
+    ],
+    [
+     "",
+     "https://wagtail.org/"
+    ]
+   ],
+   "푸터 글": [
+    "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+    "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+   ]
+  },
+  "/about/": {
+   "푸터 링크": [
+    [
+     "",
+     "https://github.com/wagtail/wagtail"
+    ],
+    [
+     "",
+     "https://twitter.com/wagtailcms"
+    ],
+    [
+     "",
+     "https://wagtail.org/"
+    ]
+   ],
+   "푸터 글": [
+    "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+    "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+   ]
+  }
+ }
+}

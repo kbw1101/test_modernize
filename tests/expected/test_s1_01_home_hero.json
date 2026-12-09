@@ -1,0 +1,75 @@
+{
+ "test": "test_s1_01_home_hero",
+ "keep": "§1 히어로 이미지(1920×600), 제목, 소개 문구(hero_text), CTA 버튼이 나온다. CTA는 연결된 페이지로 가고, 연결된 페이지가 없으면 글자만 나온다.",
+ "observed": {
+  "예제 데이터": {
+   "첫 그림": [
+    1080,
+    339,
+    "fill-1920x600"
+   ],
+   "제목부터": [
+    [
+     "h",
+     1,
+     "Welcome to the Wagtail Bakery!"
+    ],
+    [
+     "t",
+     "Welcome to the Wagtail Bakery!"
+    ],
+    [
+     "t",
+     "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System."
+    ],
+    [
+     "a",
+     "Learn more about Wagtail",
+     "/about/"
+    ],
+    [
+     "t",
+     "Learn more about Wagtail"
+    ],
+    [
+     "img",
+     200,
+     200,
+     "fill-200x200"
+    ]
+   ]
+  },
+  "CTA 연결 없음": {
+   "첫 그림": [
+    1080,
+    339,
+    "fill-1920x600"
+   ],
+   "제목부터": [
+    [
+     "h",
+     1,
+     "Welcome to the Wagtail Bakery!"
+    ],
+    [
+     "t",
+     "Welcome to the Wagtail Bakery!"
+    ],
+    [
+     "t",
+     "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System."
+    ],
+    [
+     "t",
+     "Learn more about Wagtail"
+    ],
+    [
+     "img",
+     200,
+     200,
+     "fill-200x200"
+    ]
+   ]
+  }
+ }
+}

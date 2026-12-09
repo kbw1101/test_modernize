@@ -1,0 +1,30 @@
+{
+ "test": "test_s0_10_custom_404_500",
+ "keep": "§0 404와 500 화면이 커스텀 템플릿으로 나온다.",
+ "observed": {
+  "404": [
+   404,
+   [
+    "The Wagtail Bakery",
+    "Toggle navigation",
+    "Breads",
+    "Locations",
+    "Blog",
+    "Gallery",
+    "Contact Us",
+    "About",
+    "Page not found",
+    "Sorry, this page could not be found.",
+    "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+    "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+   ]
+  ],
+  "500": [
+   500,
+   [
+    "Internal server error",
+    "Sorry, there seems to be an error. Please try again soon."
+   ]
+  ]
+ }
+}

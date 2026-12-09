@@ -1,0 +1,103 @@
+{
+ "test": "test_s7_02_about",
+ "keep": "§7 소개 `/about/`: 표준 페이지로 소개, 본문, 이미지가 나온다.",
+ "observed": {
+  "본문": [
+   [
+    "h",
+    1,
+    "About"
+   ],
+   [
+    "t",
+    "About"
+   ],
+   [
+    "h",
+    2,
+    "Welcome to the Wagtail Demo Site!"
+   ],
+   [
+    "t",
+    "Welcome to the Wagtail Demo Site!"
+   ],
+   [
+    "t",
+    "If you've gotten this far, congratulations - you're running an instance of a killer content management system written for and on top of Django, the framework for perfectionists with deadlines."
+   ],
+   [
+    "t",
+    "What does Wagtail get you that Django alone does not?"
+   ],
+   [
+    "t",
+    "Focus on content creators/managers, rather than developers (but developer-friendly!)"
+   ],
+   [
+    "t",
+    "\"Page-centric\" content modeling"
+   ],
+   [
+    "t",
+    "Beautiful, modern, intuitive user interface optimized for content people"
+   ],
+   [
+    "t",
+    "Super-powerful hierarchical content management (\"content trees\")"
+   ],
+   [
+    "t",
+    "User- and group-based permissions system attached to content hierarchies"
+   ],
+   [
+    "t",
+    "Flexible image resizing with a ton of image display helpers"
+   ],
+   [
+    "a",
+    "StreamFields",
+    "https://torchbox.com/blog/rich-text-fields-and-faster-horses/"
+   ],
+   [
+    "t",
+    "Innovative \"StreamFields\" as an alternative to traditional \"anything goes\" rich text fields"
+   ],
+   [
+    "t",
+    "Intuitive choosers for embedded Pages, Images, Documents and other content"
+   ],
+   [
+    "t",
+    "Native integration with ElasticSearch to help you build powerful search features"
+   ],
+   [
+    "t",
+    "Template tags to help create image renditions, smart links, and to navigate content trees"
+   ],
+   [
+    "t",
+    "If you're new to Wagtail, there are two primary paths to learning:"
+   ],
+   [
+    "t",
+    "The source code that powers this demo site"
+   ],
+   [
+    "a",
+    "tutorial",
+    "https://docs.wagtail.org/en/stable/getting_started/index.html"
+   ],
+   [
+    "t",
+    "The official tutorial"
+   ]
+  ],
+  "그림": [
+   [
+    500,
+    375,
+    "width-500"
+   ]
+  ]
+ }
+}

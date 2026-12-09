@@ -1,0 +1,120 @@
+{
+ "test": "test_s4_05_location_map",
+ "keep": "§4 [추가] lat_long 좌표로 Google 지도가 그려지고 마커가 찍힌다. 확대 수준은 15이고 스크롤 확대는 꺼져 있다.",
+ "observed": {
+  "/locations/new-york/": {
+   "lat": [
+    "63.9095213",
+    "63.9095213"
+   ],
+   "lng": [
+    "-16.7093877",
+    "-16.7093877"
+   ],
+   "zoom": [
+    "15"
+   ],
+   "scrollwheel": [
+    "false"
+   ],
+   "marker title": [
+    "Hof"
+   ]
+  },
+  "/locations/reykjavik/": {
+   "lat": [
+    "64.144018",
+    "64.144018"
+   ],
+   "lng": [
+    "-21.950953",
+    "-21.950953"
+   ],
+   "zoom": [
+    "15"
+   ],
+   "scrollwheel": [
+    "false"
+   ],
+   "marker title": [
+    "Reykjavik"
+   ]
+  },
+  "/locations/london/": {
+   "lat": [
+    "63.419061",
+    "63.419061"
+   ],
+   "lng": [
+    "-19.0064982",
+    "-19.0064982"
+   ],
+   "zoom": [
+    "15"
+   ],
+   "scrollwheel": [
+    "false"
+   ],
+   "marker title": [
+    "Vik"
+   ]
+  },
+  "/locations/wellington/": {
+   "lat": [
+    "63.9375899",
+    "63.9375899"
+   ],
+   "lng": [
+    "-21.0419085",
+    "-21.0419085"
+   ],
+   "zoom": [
+    "15"
+   ],
+   "scrollwheel": [
+    "false"
+   ],
+   "marker title": [
+    "Selfoss"
+   ]
+  },
+  "/locations/hofn/": {
+   "lat": [
+    "64.2518583",
+    "64.2518583"
+   ],
+   "lng": [
+    "-15.2037097",
+    "-15.2037097"
+   ],
+   "zoom": [
+    "15"
+   ],
+   "scrollwheel": [
+    "false"
+   ],
+   "marker title": [
+    "Höfn"
+   ]
+  },
+  "/locations/akranes/": {
+   "lat": [
+    "64.3214253",
+    "64.3214253"
+   ],
+   "lng": [
+    "-22.0674947",
+    "-22.0674947"
+   ],
+   "zoom": [
+    "15"
+   ],
+   "scrollwheel": [
+    "false"
+   ],
+   "marker title": [
+    "Akranes"
+   ]
+  }
+ }
+}

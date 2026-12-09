@@ -1,0 +1,270 @@
+{
+ "test": "test_s2_03_blog_tag_filter",
+ "keep": "§2 `/blog/tags/<slug>/`로 가면 그 태그가 붙은 글만 남고, \"Viewing all blog posts by <태그>\"가 나온다.",
+ "observed": {
+  "/blog/tags/baking": {
+   "넘어감": [
+    [
+     "/blog/tags/baking/",
+     301
+    ]
+   ],
+   "상태": 200,
+   "Viewing 줄": [
+    "Viewing all blog posts by baking"
+   ],
+   "제목": [
+    [
+     1,
+     ""
+    ],
+    [
+     2,
+     "The Greatest Thing Since Sliced Bread"
+    ]
+   ],
+   "글": [
+    [
+     "The Greatest Thing Since Sliced Bread Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to … Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+     "/blog/sliced-bread/"
+    ]
+   ],
+   "태그 링크": []
+  },
+  "/blog/tags/dessert": {
+   "넘어감": [
+    [
+     "/blog/tags/dessert/",
+     301
+    ]
+   ],
+   "상태": 200,
+   "Viewing 줄": [
+    "Viewing all blog posts by dessert"
+   ],
+   "제목": [
+    [
+     1,
+     ""
+    ],
+    [
+     2,
+     "Desserts with Benefits"
+    ]
+   ],
+   "글": [
+    [
+     "Desserts with Benefits A Boston cream pie is a yellow butter cake that is filled with custard or … Feb. 24, 2019 by Olivia Ava",
+     "/blog/desserts-benefits/"
+    ]
+   ],
+   "태그 링크": []
+  },
+  "/blog/tags/fermentation": {
+   "넘어감": [
+    [
+     "/blog/tags/fermentation/",
+     301
+    ]
+   ],
+   "상태": 200,
+   "Viewing 줄": [
+    "Viewing all blog posts by fermentation"
+   ],
+   "제목": [
+    [
+     1,
+     ""
+    ],
+    [
+     2,
+     "Tracking Wild Yeast"
+    ],
+    [
+     2,
+     "The Great Icelandic Baking Show"
+    ]
+   ],
+   "글": [
+    [
+     "Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson",
+     "/blog/wild-yeast/"
+    ],
+    [
+     "The Great Icelandic Baking Show Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through … March 21, 2019 by Lightnin' Hopkins",
+     "/blog/icelandic-baking/"
+    ]
+   ],
+   "태그 링크": []
+  },
+  "/blog/tags/fire": {
+   "넘어감": [
+    [
+     "/blog/tags/fire/",
+     301
+    ]
+   ],
+   "상태": 200,
+   "Viewing 줄": [
+    "Viewing all blog posts by fire"
+   ],
+   "제목": [
+    [
+     1,
+     ""
+    ],
+    [
+     2,
+     "Bread and Circuses"
+    ]
+   ],
+   "글": [
+    [
+     "Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava",
+     "/blog/bread-circuses/"
+    ]
+   ],
+   "태그 링크": []
+  },
+  "/blog/tags/grain": {
+   "넘어감": [
+    [
+     "/blog/tags/grain/",
+     301
+    ]
+   ],
+   "상태": 200,
+   "Viewing 줄": [
+    "Viewing all blog posts by grain"
+   ],
+   "제목": [
+    [
+     1,
+     ""
+    ],
+    [
+     2,
+     "The Great Icelandic Baking Show"
+    ],
+    [
+     2,
+     "The Joy of (Baking) Soda"
+    ]
+   ],
+   "글": [
+    [
+     "The Great Icelandic Baking Show Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through … March 21, 2019 by Lightnin' Hopkins",
+     "/blog/icelandic-baking/"
+    ],
+    [
+     "The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+     "/blog/joy-baking-soda/"
+    ]
+   ],
+   "태그 링크": []
+  },
+  "/blog/tags/sandwich": {
+   "넘어감": [
+    [
+     "/blog/tags/sandwich/",
+     301
+    ]
+   ],
+   "상태": 200,
+   "Viewing 줄": [
+    "Viewing all blog posts by sandwich"
+   ],
+   "제목": [
+    [
+     1,
+     ""
+    ],
+    [
+     2,
+     "The Greatest Thing Since Sliced Bread"
+    ]
+   ],
+   "글": [
+    [
+     "The Greatest Thing Since Sliced Bread Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to … Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+     "/blog/sliced-bread/"
+    ]
+   ],
+   "태그 링크": []
+  },
+  "/blog/tags/soda": {
+   "넘어감": [
+    [
+     "/blog/tags/soda/",
+     301
+    ]
+   ],
+   "상태": 200,
+   "Viewing 줄": [
+    "Viewing all blog posts by soda"
+   ],
+   "제목": [
+    [
+     1,
+     ""
+    ],
+    [
+     2,
+     "The Joy of (Baking) Soda"
+    ]
+   ],
+   "글": [
+    [
+     "The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+     "/blog/joy-baking-soda/"
+    ]
+   ],
+   "태그 링크": []
+  },
+  "/blog/tags/yeast": {
+   "넘어감": [
+    [
+     "/blog/tags/yeast/",
+     301
+    ]
+   ],
+   "상태": 200,
+   "Viewing 줄": [
+    "Viewing all blog posts by yeast"
+   ],
+   "제목": [
+    [
+     1,
+     ""
+    ],
+    [
+     2,
+     "Tracking Wild Yeast"
+    ],
+    [
+     2,
+     "Bread and Circuses"
+    ],
+    [
+     2,
+     "The Joy of (Baking) Soda"
+    ]
+   ],
+   "글": [
+    [
+     "Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson",
+     "/blog/wild-yeast/"
+    ],
+    [
+     "Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava",
+     "/blog/bread-circuses/"
+    ],
+    [
+     "The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+     "/blog/joy-baking-soda/"
+    ]
+   ],
+   "태그 링크": []
+  }
+ }
+}

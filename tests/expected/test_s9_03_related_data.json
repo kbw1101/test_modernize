@@ -1,0 +1,432 @@
+{
+ "test": "test_s9_03_related_data",
+ "keep": "§9 그 밖의 연결 데이터가 그대로다: 태그 13개, 작성자 4명, 국가 25개, 빵 종류 18개, 재료 5개, 영업시간 42건, 푸터 문구, 문의 항목 5개.",
+ "observed": {
+  "태그": [
+   "baking",
+   "bike",
+   "dessert",
+   "economics",
+   "europe",
+   "fermentation",
+   "fire",
+   "grain",
+   "pie",
+   "pineapple",
+   "sandwich",
+   "soda",
+   "yeast"
+  ],
+  "작성자": [
+   "Lightnin' Hopkins",
+   "Muddy Waters",
+   "Olivia Ava",
+   "Roberta Johnson"
+  ],
+  "국가": [
+   "Afghanistan",
+   "China",
+   "China (Northwestern Yunnan, Naxi people)",
+   "Egypt",
+   "France",
+   "India\nPakistan",
+   "India (Kerala)\nSri Lanka",
+   "Iran\nAfghanistan (northwestern)",
+   "Ireland",
+   "Italy",
+   "Jamaica",
+   "Japan",
+   "Libya",
+   "North America",
+   "Poland",
+   "Polish/Ashkenazi Jewish",
+   "Portugal (Madeira)",
+   "Scandinavia",
+   "Slovenia",
+   "South America (Northern)",
+   "Tibet (Central)",
+   "Turkey",
+   "United Kingdom (Scotland)",
+   "United Kingdom (Wales)",
+   "United States (New England)"
+  ],
+  "빵 종류": [
+   "Buckwheat bread",
+   "Bun",
+   "Cornbread",
+   "Flatbread",
+   "Fruit bread",
+   "Pancake",
+   "Quick or yeast bread",
+   "Rye bread",
+   "Sweet bread",
+   "Sweet bun",
+   "Unleavened Flatbread",
+   "Unleavened bread",
+   "Varies widely",
+   "Various thick, round breads",
+   "Waffle",
+   "Yeast bread",
+   "Yeast bread or unleavened",
+   "asdf"
+  ],
+  "재료": [
+   "Cinnamon",
+   "Flour",
+   "Salt",
+   "Water",
+   "Yeast"
+  ],
+  "영업시간": [
+   [
+    "Hof",
+    "MON",
+    "08:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "Hof",
+    "TUES",
+    "08:00:00",
+    "20:00:00",
+    false
+   ],
+   [
+    "Hof",
+    "WED",
+    "08:00:00",
+    "20:00:00",
+    false
+   ],
+   [
+    "Hof",
+    "THUR",
+    "08:00:00",
+    "17:00:00",
+    false
+   ],
+   [
+    "Hof",
+    "FRI",
+    "08:00:00",
+    "17:00:00",
+    false
+   ],
+   [
+    "Hof",
+    "SAT",
+    "None",
+    "None",
+    true
+   ],
+   [
+    "Hof",
+    "SUN",
+    "None",
+    "None",
+    true
+   ],
+   [
+    "Reykjavik",
+    "MON",
+    "09:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "Reykjavik",
+    "TUES",
+    "09:00:00",
+    "20:00:00",
+    false
+   ],
+   [
+    "Reykjavik",
+    "WED",
+    "06:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "Reykjavik",
+    "THUR",
+    "09:00:00",
+    "22:00:00",
+    false
+   ],
+   [
+    "Reykjavik",
+    "FRI",
+    "09:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "Reykjavik",
+    "SAT",
+    "09:00:00",
+    "13:00:00",
+    false
+   ],
+   [
+    "Reykjavik",
+    "SUN",
+    "None",
+    "None",
+    true
+   ],
+   [
+    "Vik",
+    "MON",
+    "06:00:00",
+    "20:00:00",
+    false
+   ],
+   [
+    "Vik",
+    "TUES",
+    "05:00:00",
+    "21:00:00",
+    false
+   ],
+   [
+    "Vik",
+    "WED",
+    "08:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "Vik",
+    "THUR",
+    "07:00:00",
+    "19:00:00",
+    false
+   ],
+   [
+    "Vik",
+    "FRI",
+    "None",
+    "None",
+    true
+   ],
+   [
+    "Vik",
+    "SAT",
+    "07:00:00",
+    "19:00:00",
+    false
+   ],
+   [
+    "Vik",
+    "SUN",
+    "09:00:00",
+    "12:00:00",
+    false
+   ],
+   [
+    "Selfoss",
+    "MON",
+    "08:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "Selfoss",
+    "TUES",
+    "None",
+    "None",
+    true
+   ],
+   [
+    "Selfoss",
+    "WED",
+    "09:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "Selfoss",
+    "THUR",
+    "09:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "Selfoss",
+    "FRI",
+    "09:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "Selfoss",
+    "SAT",
+    "07:00:00",
+    "13:00:00",
+    false
+   ],
+   [
+    "Selfoss",
+    "SUN",
+    "None",
+    "None",
+    true
+   ],
+   [
+    "Höfn",
+    "MON",
+    "09:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "Höfn",
+    "TUES",
+    "09:00:00",
+    "20:00:00",
+    false
+   ],
+   [
+    "Höfn",
+    "WED",
+    "06:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "Höfn",
+    "THUR",
+    "09:00:00",
+    "22:00:00",
+    false
+   ],
+   [
+    "Höfn",
+    "FRI",
+    "09:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "Höfn",
+    "SAT",
+    "09:00:00",
+    "13:00:00",
+    false
+   ],
+   [
+    "Höfn",
+    "SUN",
+    "None",
+    "None",
+    true
+   ],
+   [
+    "Akranes",
+    "MON",
+    "09:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "Akranes",
+    "TUES",
+    "09:00:00",
+    "20:00:00",
+    false
+   ],
+   [
+    "Akranes",
+    "WED",
+    "06:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "Akranes",
+    "THUR",
+    "09:00:00",
+    "22:00:00",
+    false
+   ],
+   [
+    "Akranes",
+    "FRI",
+    "09:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "Akranes",
+    "SAT",
+    "09:00:00",
+    "13:00:00",
+    false
+   ],
+   [
+    "Akranes",
+    "SUN",
+    "None",
+    "None",
+    true
+   ]
+  ],
+  "푸터 문구": [
+   "<p>Copyright <b>The Wagtail Bakery</b>, 2019. All rights reserved.<br/><i>\"If you read a lot you're well read / If you eat a lot you're well bread.\"</i></p>"
+  ],
+  "문의 항목": [
+   [
+    "Subject",
+    "singleline",
+    true,
+    "",
+    "",
+    ""
+   ],
+   [
+    "Your Name",
+    "singleline",
+    true,
+    "",
+    "",
+    ""
+   ],
+   [
+    "Your Email",
+    "email",
+    true,
+    "",
+    "you@example.com",
+    ""
+   ],
+   [
+    "Purpose",
+    "dropdown",
+    true,
+    "Comment, Question, Feedback",
+    "",
+    ""
+   ],
+   [
+    "Body",
+    "multiline",
+    true,
+    "",
+    "",
+    "What's on your mind?"
+   ]
+  ],
+  "개수": {
+   "태그": 13,
+   "작성자": 4,
+   "국가": 25,
+   "빵 종류": 18,
+   "재료": 5,
+   "영업시간": 42,
+   "푸터 문구": 1,
+   "문의 항목": 5
+  }
+ }
+}

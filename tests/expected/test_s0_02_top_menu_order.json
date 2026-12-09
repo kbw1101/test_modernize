@@ -1,0 +1,72 @@
+{
+ "test": "test_s0_02_top_menu_order",
+ "keep": "§0 위 메뉴에 Breads · Locations · Blog · Gallery · Contact Us · About이 이 순서로 나온다. 메뉴에 넣도록 표시된 공개 페이지만 나온다.",
+ "observed": {
+  "예제 데이터": [
+   [
+    "Breads",
+    "/breads/"
+   ],
+   [
+    "Locations",
+    "/locations/"
+   ],
+   [
+    "Blog",
+    "/blog/"
+   ],
+   [
+    "Gallery",
+    "/gallery/"
+   ],
+   [
+    "Contact Us",
+    "/contact-us/"
+   ],
+   [
+    "About",
+    "/about/"
+   ]
+  ],
+  "About을 내림": [
+   [
+    "Breads",
+    "/breads/"
+   ],
+   [
+    "Locations",
+    "/locations/"
+   ],
+   [
+    "Blog",
+    "/blog/"
+   ],
+   [
+    "Gallery",
+    "/gallery/"
+   ],
+   [
+    "Contact Us",
+    "/contact-us/"
+   ]
+  ],
+  "About을 내리고 Gallery를 메뉴에서 뺌": [
+   [
+    "Breads",
+    "/breads/"
+   ],
+   [
+    "Locations",
+    "/locations/"
+   ],
+   [
+    "Blog",
+    "/blog/"
+   ],
+   [
+    "Contact Us",
+    "/contact-us/"
+   ]
+  ]
+ }
+}

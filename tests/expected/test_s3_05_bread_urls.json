@@ -1,0 +1,72 @@
+{
+ "test": "test_s3_05_bread_urls",
+ "keep": "§3 빵 11개의 URL이 그대로다.",
+ "observed": {
+  "/breads/anadama-bread/": [
+   200,
+   [
+    "Anadama"
+   ]
+  ],
+  "/breads/anpan/": [
+   200,
+   [
+    "Anpan"
+   ]
+  ],
+  "/breads/appam-hoppers/": [
+   200,
+   [
+    "Appam"
+   ]
+  ],
+  "/breads/arepa/": [
+   200,
+   [
+    "Arepa"
+   ]
+  ],
+  "/breads/bagel/": [
+   200,
+   [
+    "Bagel"
+   ]
+  ],
+  "/breads/baguette-french-stick-french-bread/": [
+   200,
+   [
+    "Baguette"
+   ]
+  ],
+  "/breads/bammy/": [
+   200,
+   [
+    "Bammy"
+   ]
+  ],
+  "/breads/bazin/": [
+   200,
+   [
+    "Bazin"
+   ]
+  ],
+  "/breads/bhakri/": [
+   200,
+   [
+    "Bhakri"
+   ]
+  ],
+  "/breads/black-bread/": [
+   200,
+   [
+    "Black bread"
+   ]
+  ],
+  "/breads/bolani/": [
+   200,
+   [
+    "Bolani"
+   ]
+  ]
+ }
+}

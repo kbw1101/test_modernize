@@ -1,0 +1,19 @@
+{
+ "test": "test_s0_03_menu_highlights_section",
+ "keep": "§0 지금 보고 있는 섹션의 메뉴가 강조된다. 그 아래 페이지에 있을 때도 강조된다.",
+ "observed": {
+  "/": [],
+  "/breads/": [
+   "Breads"
+  ],
+  "/breads/bagel/": [
+   "Breads"
+  ],
+  "/blog/wild-yeast/": [
+   "Blog"
+  ],
+  "/about/": [
+   "About"
+  ]
+ }
+}

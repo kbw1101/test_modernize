@@ -1,0 +1,87 @@
+{
+ "test": "test_s0_11_streamfield_blocks",
+ "keep": "§0 본문(StreamField)의 블록 5종이 지금처럼 그려진다.",
+ "observed": {
+  "제목(수준, 글)": [
+   [
+    1,
+    "About"
+   ],
+   [
+    2,
+    "Heading size two"
+   ],
+   [
+    3,
+    "Heading size three"
+   ],
+   [
+    4,
+    "Heading size four"
+   ]
+  ],
+  "본문": [
+   [
+    "h",
+    1,
+    "About"
+   ],
+   [
+    "t",
+    "About"
+   ],
+   [
+    "h",
+    2,
+    "Heading size two"
+   ],
+   [
+    "t",
+    "Heading size two"
+   ],
+   [
+    "h",
+    3,
+    "Heading size three"
+   ],
+   [
+    "t",
+    "Heading size three"
+   ],
+   [
+    "h",
+    4,
+    "Heading size four"
+   ],
+   [
+    "t",
+    "Heading size four"
+   ],
+   [
+    "t",
+    "Paragraph with rich text."
+   ],
+   [
+    "img",
+    282,
+    282,
+    "fill-600x600"
+   ],
+   [
+    "t",
+    "Caption text - Attribution text"
+   ],
+   [
+    "t",
+    "Quote text"
+   ],
+   [
+    "t",
+    "Mary Berry"
+   ]
+  ],
+  "임베드 iframe": [
+   "https://fake.example/embed?u=https://www.youtube.com/watch?v=SGJFWirQ3ks"
+  ]
+ }
+}
